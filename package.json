@@ -1,0 +1,58 @@
+{
+  "name": "ai-research-assistant",
+  "version": "1.0.0",
+  "description": "AI Research Assistant with Persistent Memory - Built for MCP Agents Hackathon",
+  "type": "module",
+  "main": "src/cli.ts",
+  "bin": {
+    "research-assistant": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "dev": "tsx watch src/cli.ts",
+    "test": "tsx tests/test-full-cycle.ts",
+    "test:cli": "tsx tests/test-cli-mock.ts",
+    "test:sandbox": "tsx tests/test-sandbox.ts",
+    "test:mcp": "tsx tests/test-mcp-gateway.ts",
+    "test:redis": "tsx tests/test-redis-persistence.ts",
+    "test:search": "tsx tests/test-search-scrape.ts",
+    "verify-keys": "tsx scripts/verify-keys.ts",
+    "build": "tsc",
+    "lint": "eslint src/ --ext .ts",
+    "format": "prettier --write src/"
+  },
+  "keywords": [
+    "mcp",
+    "e2b",
+    "ai-agent",
+    "research-assistant",
+    "knowledge-graph",
+    "hackathon",
+    "anthropic",
+    "claude"
+  ],
+  "author": "MCP Agents Hackathon Team",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.70.1",
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@upstash/redis": "^1.34.3",
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.7",
+    "e2b": "^2.7.0",
+    "ora": "^8.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@typescript-eslint/eslint-plugin": "^8.18.2",
+    "@typescript-eslint/parser": "^8.18.2",
+    "eslint": "^9.17.0",
+    "prettier": "^3.4.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
